@@ -6,3 +6,5 @@ vendor/
 tools/wayback/
 tools/captures/
 _pages_src/
+tools/cours/*
+!tools/cours/SOURCES.tsv

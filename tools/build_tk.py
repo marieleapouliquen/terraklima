@@ -18,7 +18,8 @@ V6 = os.path.join(TK, "v6_2023-12_2024-05")
 IDX = {}
 for root in [os.path.join(ROOT, "site_envirosya/assets/img"),       # photos de classe déjà floutées
              os.path.join(TK, "sauvegardes_navigateur"),
-             os.path.join(SITE, "tools/wayback")]:                  # images récupérées par fetch_tk.py
+             os.path.join(SITE, "tools/wayback"),                   # images récupérées par fetch_tk.py
+             os.path.join(SITE, "tools/cours")]:                    # schémas repris des documents de cours (tools/cours/SOURCES.tsv)
     for dp, dn, fn in os.walk(root):
         for f in fn:
             IDX.setdefault(f.lower(), os.path.join(dp, f))

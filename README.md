@@ -16,7 +16,7 @@ Les liens vers Enviro'SYA et Géosons renvoient vers les deux autres sites recon
 
 ## Images
 
-Très peu d'images du site ont été archivées. Celles qui existent viennent de la sauvegarde navigateur de juin 2023 et du site Enviro'SYA (photos de classe, visages floutés). Les autres restent référencées dans le Markdown et sont masquées tant que le fichier manque : la liste est dans `tools/images-manquantes.tsv` (colonne `chemin_dans_le_site`). Pour en remettre une, il suffit de déposer le fichier à ce chemin.
+Très peu d'images du site ont été archivées. Celles qui existent viennent de la sauvegarde navigateur de juin 2023 et du site Enviro'SYA (photos de classe, visages floutés). 26 schémas ont été repris des documents de cours (`~/Enseignement/2021-24 SYA/`), rapprochés par le texte qui les entoure puis vérifiés à l'œil : leur provenance est dans `tools/cours/SOURCES.tsv`. Les autres restent référencées dans le Markdown et sont masquées tant que le fichier manque : la liste est dans `tools/images-manquantes.tsv` (colonne `chemin_dans_le_site`). Pour en remettre une, il suffit de déposer le fichier à ce chemin.
 
 Toute photo de personnes doit être floutée avant publication (`tools/blur.py` et `tools/faces.swift`, comme pour Enviro'SYA).
 
