@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- if page.categories contains "blog" -%}
+  {%- assign liste = site.categories.blog | sort: "date" -%}{%- assign rub = "Blog" -%}{%- assign rub_url = "/blog/" -%}
+{%- else -%}
+  {%- assign d = page.domaines | first -%}
+  {%- assign dom = site.domaines | where: "id", d | first -%}
+  {%- assign liste = site.posts | where_exp: "p", "p.domaines contains d" | sort: "date" -%}
+  {%- assign rub = dom.titre -%}{%- assign rub_url = "/carnets-de-sciences/" | append: d | append: "/" -%}
+{%- endif -%}
+{%- for p in liste -%}{%- if p.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign prev_i = i | minus: 1 -%}{%- assign next_i = i | plus: 1 -%}
+<article class="content post">
+  <p class="post-meta">
+    <a class="sticker" href="{{ rub_url | relative_url }}">{{ rub }}</a>
+    <span>{% include date-fr.html date=page.date %}</span>
+    {%- if page.auteur %}<span>{{ page.auteur }}</span>{% endif %}
+  </p>
+  {{ content }}
+  {%- if page.tags.size > 0 %}
+  <p class="tags">{% for t in page.tags %}<span>{{ t }}</span>{% endfor %}</p>
+  {%- endif %}
+</article>
+<nav class="post-nav" aria-label="Articles">
+  {%- if i > 0 %}{% assign p = liste[prev_i] %}<a class="prev" href="{{ p.url | relative_url }}"><span>Précédent</span>{{ p.title }}</a>{% else %}<span></span>{% endif %}
+  {%- if next_i < liste.size %}{% assign p = liste[next_i] %}<a class="next" href="{{ p.url | relative_url }}"><span>Suivant</span>{{ p.title }}</a>{% endif %}
+</nav>

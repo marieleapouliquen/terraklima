@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{%- assign fiches = site.posts | where_exp: "p", "p.domaines contains page.domaine" | sort: "date" -%}
+<div class="content">
+{{ content }}
+</div>
+{%- if fiches.size > 0 %}
+<section class="panel panel-blue">
+  <h2>Fiches de cours</h2>
+  <div class="grid">
+    {%- for p in fiches %}{% include card.html post=p %}{% endfor %}
+  </div>
+</section>
+{%- endif %}

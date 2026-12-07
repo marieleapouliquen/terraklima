@@ -1,0 +1,11 @@
+---
+title: "Blog"
+permalink: /blog/
+layout: default
+---
+<section class="panel panel-yellow">
+  <h2>EnviroSYA | Sorties, projets et évènements</h2>
+  <div class="grid">
+    {%- for p in site.categories.blog %}{% include card.html post=p %}{% endfor %}
+  </div>
+</section>

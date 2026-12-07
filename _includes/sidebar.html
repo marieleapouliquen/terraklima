@@ -1,0 +1,24 @@
+<header class="site-header" id="side-nav">
+  <a class="logo" href="{{ '/' | relative_url }}">
+    <img src="{{ '/assets/img/site/globe.png' | relative_url }}" alt="">
+    <span>terra klima</span>
+  </a>
+  <nav aria-label="Menu principal">
+    <ul class="menu">
+      {%- for item in site.data.navigation %}
+      {%- assign actif = false %}{% if page.url == item.url %}{% assign actif = true %}{% endif %}
+      <li{% if item.enfants %} class="has-sub"{% endif %}>
+        <a href="{{ item.url | relative_url }}"{% if actif %} aria-current="page"{% endif %}>{{ item.titre }}</a>
+        {%- if item.enfants %}
+        <ul class="sub">
+          {%- for e in item.enfants %}
+          <li><a href="{{ e.url | relative_url }}"{% if page.url == e.url %} aria-current="page"{% endif %}>{{ e.titre }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  <p class="side-links"><a href="{{ site.geosons }}">Aller sur Géosons</a><a href="{{ site.envirosya }}">Aller sur Enviro'SYA</a></p>
+</header>

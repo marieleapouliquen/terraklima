@@ -1,0 +1,17 @@
+---
+title: "Cours et fiches thématiques"
+permalink: /carnets-de-sciences/
+layout: default
+---
+<div class="content"><p class="lead">Les Carnets de sciences rassemblent les cours et fiches thématiques du blog, en six domaines.</p></div>
+{%- for d in site.domaines %}
+{%- assign fiches = site.posts | where_exp: "p", "p.domaines contains d.id" | sort: "date" -%}
+<section class="panel {% cycle 'panel-blue', 'panel-yellow' %}">
+  <h2><a href="{{ '/carnets-de-sciences/' | append: d.id | append: '/' | relative_url }}" style="color:inherit">{{ d.titre }}</a></h2>
+  {%- if fiches.size > 0 %}
+  <div class="grid">{% for p in fiches %}{% include card.html post=p court=true %}{% endfor %}</div>
+  {%- else %}
+  <p><a class="btn" href="{{ '/carnets-de-sciences/' | append: d.id | append: '/' | relative_url }}">Voir la rubrique</a></p>
+  {%- endif %}
+</section>
+{%- endfor %}

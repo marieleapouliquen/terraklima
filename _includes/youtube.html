@@ -1,0 +1,4 @@
+<figure class="video">
+  <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{{ include.id }}" title="{{ include.titre | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>{{ include.titre }}{% if include.auteurs %}, par {{ include.auteurs }}{% endif %}</figcaption>
+</figure>

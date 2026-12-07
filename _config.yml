@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------
+#  Terra Klima, Jekyll / GitHub Pages
+#  Reconstitution de terraklima.fr dans sa version de juin 2023
+#  (WordPress + OceanWP + Elementor) : « Le blog de Marie-Léa Pouliquen ».
+#  Mise en page reprise de l'original : colonne de menu orange à gauche,
+#  barre noire, bandeau de titre vert, fond blanc dégradé vers le jaune.
+# ---------------------------------------------------------------
+
+title: "terra klima"
+tagline: "Le blog de Marie-Léa Pouliquen"
+description: "Blog consacré à l'enseignement des Sciences de la Terre et du Climat : carnets de sciences, activités en ligne, travaux des classes de sciences environnementales de School Year Abroad France."
+author: "Marie-Léa Pouliquen"
+lang: fr
+locale: fr_FR
+timezone: Europe/Paris
+
+# Servi sous le domaine du site principal : https://www.marieleapouliquen.com/terraklima/
+url: "https://www.marieleapouliquen.com"
+baseurl: "/terraklima"
+
+geosons: "https://www.marieleapouliquen.com/geosons/"
+envirosya: "https://www.marieleapouliquen.com/envirosya/"
+
+domaines:
+  - { id: ecologie, titre: "Écologie", court: "écologie" }
+  - { id: geologie, titre: "Géologie", court: "géologie" }
+  - { id: climatologie, titre: "Climatologie", court: "climat" }
+  - { id: oceanographie, titre: "Océanographie", court: "océans" }
+  - { id: physico-chimie-de-latmosphere, titre: "Physico-chimie de l'atmosphère", court: "atmosphère" }
+  - { id: pollution-de-lair, titre: "Pollution de l'air", court: "pollution" }
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+# Articles aux mêmes adresses que sur l'ancien blog : /les-ages-glaciaires/
+permalink: /:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "laquo", "raquo"]
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - tools/
+  - vendor/
+  - .jekyll-cache/
+  - _pages_src/
