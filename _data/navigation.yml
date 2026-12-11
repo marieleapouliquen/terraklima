@@ -1,14 +1,14 @@
 - titre: "Enseignement"
   url: "/envirosya/"
 - titre: "Cours et fiches thématiques"
-  url: "/carnets-de-sciences/"
+  url: "https://www.marieleapouliquen.com/envirosya/fiches-de-cours/"
   enfants:
-    - { titre: "Écologie", url: "/carnets-de-sciences/ecologie/" }
-    - { titre: "Géologie", url: "/carnets-de-sciences/geologie/" }
-    - { titre: "Climatologie", url: "/carnets-de-sciences/climatologie/" }
-    - { titre: "Océanographie", url: "/carnets-de-sciences/oceanographie/" }
-    - { titre: "Physico-chimie de l'atmosphère", url: "/carnets-de-sciences/physico-chimie-de-latmosphere/" }
-    - { titre: "Pollution de l'air", url: "/carnets-de-sciences/pollution-de-lair/" }
+    - { titre: "Écologie", url: "https://www.marieleapouliquen.com/envirosya/fiches-de-cours/ecologie/" }
+    - { titre: "Géologie", url: "https://www.marieleapouliquen.com/envirosya/fiches-de-cours/geologie/" }
+    - { titre: "Climatologie", url: "https://www.marieleapouliquen.com/envirosya/fiches-de-cours/climatologie/" }
+    - { titre: "Océanographie", url: "https://www.marieleapouliquen.com/envirosya/fiches-de-cours/oceanographie/" }
+    - { titre: "Physico-chimie de l'atmosphère", url: "https://www.marieleapouliquen.com/envirosya/fiches-de-cours/physico-chimie-de-latmosphere/" }
+    - { titre: "Pollution de l'air", url: "https://www.marieleapouliquen.com/envirosya/fiches-de-cours/pollution-de-lair/" }
 - titre: "Activités en ligne"
   url: "/activites-en-ligne/"
 - titre: "Blog"

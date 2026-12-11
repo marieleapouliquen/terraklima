@@ -8,11 +8,11 @@
       {%- for item in site.data.navigation %}
       {%- assign actif = false %}{% if page.url == item.url %}{% assign actif = true %}{% endif %}
       <li{% if item.enfants %} class="has-sub"{% endif %}>
-        <a href="{{ item.url | relative_url }}"{% if actif %} aria-current="page"{% endif %}>{{ item.titre }}</a>
+        <a href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}"{% if actif %} aria-current="page"{% endif %}>{{ item.titre }}</a>
         {%- if item.enfants %}
         <ul class="sub">
           {%- for e in item.enfants %}
-          <li><a href="{{ e.url | relative_url }}"{% if page.url == e.url %} aria-current="page"{% endif %}>{{ e.titre }}</a></li>
+          <li><a href="{% if e.url contains '://' %}{{ e.url }}{% else %}{{ e.url | relative_url }}{% endif %}"{% if page.url == e.url %} aria-current="page"{% endif %}>{{ e.titre }}</a></li>
           {%- endfor %}
         </ul>
         {%- endif %}

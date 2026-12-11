@@ -41,3 +41,5 @@ Puis ouvrir http://localhost:4012/terraklima/.
 ## Publication
 
 Le workflow `.github/workflows/pages.yml` construit et publie le site sur GitHub Pages à chaque envoi sur `main`, comme pour Géosons et Enviro'SYA.
+
+> **Décembre 2026 :** les cours et fiches thématiques (anciens « Carnets de sciences », 40 fiches et 6 rubriques) ont été déplacés vers le site Enviro'SYA (`/envirosya/fiches-de-cours/`). Les anciennes adresses redirigent vers la nouvelle (dossier `redirections/`). Ne pas relancer la partie « carnets » de `tools/build_tk.py`, qui les recréerait ici.

@@ -2,24 +2,21 @@
 title: "Accueil"
 layout: default
 ---
-{%- assign histoire = site.posts | where_exp: "p", "p.domaines contains 'climatologie'" | sort: "date" -%}
 {%- assign billets = site.categories.blog -%}
 <div class="home-cols">
   <div>
     <section class="panel panel-blue">
       <h2>Carnets de sciences</h2>
       <ul class="pills">
-        <li><a href="{{ '/carnets-de-sciences/oceanographie/' | relative_url }}">océans</a></li>
-        <li><a href="{{ '/carnets-de-sciences/geologie/' | relative_url }}">géologie</a></li>
-        <li><a href="{{ '/carnets-de-sciences/ecologie/' | relative_url }}">écologie</a></li>
-        <li><a href="{{ '/carnets-de-sciences/climatologie/' | relative_url }}">climat</a></li>
-        <li><a href="{{ '/carnets-de-sciences/physico-chimie-de-latmosphere/' | relative_url }}">atmosphère</a></li>
-        <li><a href="{{ '/carnets-de-sciences/pollution-de-lair/' | relative_url }}">pollution de l'air</a></li>
+        <li><a href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/oceanographie/">océans</a></li>
+        <li><a href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/geologie/">géologie</a></li>
+        <li><a href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/ecologie/">écologie</a></li>
+        <li><a href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/climatologie/">climat</a></li>
+        <li><a href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/physico-chimie-de-latmosphere/">atmosphère</a></li>
+        <li><a href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/pollution-de-lair/">pollution de l'air</a></li>
       </ul>
-      <div class="grid">
-        {%- for p in histoire limit: 6 %}{% include card.html post=p %}{% endfor %}
-      </div>
-      <p class="panel-foot"><a class="btn" href="{{ '/carnets-de-sciences/' | relative_url }}">Voir + d'articles</a></p>
+      <p>Les cours et fiches thématiques sont désormais regroupés sur le site Enviro'SYA.</p>
+      <p class="panel-foot"><a class="btn" href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/">Voir les fiches de cours</a></p>
     </section>
 
     <section class="panel panel-yellow">
@@ -37,7 +34,7 @@ layout: default
       <h2 class="c-purple">Earth Sciences</h2>
       <h2 class="c-blue">Climate</h2>
       <h2 class="c-red">Nature Journaling</h2>
-      <p>Terra Klima est un blog consacré à l’enseignement des Sciences de la Terre et du Climat s’adressant aux néophytes. Il comprend un espace de ressources pédagogiques (<a href="{{ '/carnets-de-sciences/' | relative_url }}">Carnets de Sciences</a> &amp; <a href="{{ '/mediation-scientifique/' | relative_url }}">Médiation Scientifique</a>) et un espace dédié aux travaux des classes de Sciences Environnementales de School Year Abroad.</p>
+      <p>Terra Klima est un blog consacré à l’enseignement des Sciences de la Terre et du Climat s’adressant aux néophytes. Il comprend un espace de ressources pédagogiques (<a href="https://www.marieleapouliquen.com/envirosya/fiches-de-cours/">Carnets de Sciences</a> &amp; <a href="{{ '/mediation-scientifique/' | relative_url }}">Médiation Scientifique</a>) et un espace dédié aux travaux des classes de Sciences Environnementales de School Year Abroad.</p>
     </div>
     <div class="aside-box redac">
       <h2>La Rédactrice</h2>
